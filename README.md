@@ -1,36 +1,78 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🧠 FlashCard Quiz App
 
-## Getting Started
+> CodeAlpha Internship — App Development Track | Task 1
 
-First, run the development server:
+A modern flashcard-based study app built with Next.js 14 and Tailwind CSS. Create, flip, and master any topic at your own pace.
 
+---
+
+## 🌐 Live Demo
+[View Live App](https://code-alpha-flashcard-quiz-app.vercel.app/)
+
+---
+
+## ✨ Features
+- 📇 **Flip cards** with smooth 3D animation
+- ➕ **Add**, ✏️ **Edit**, 🗑️ **Delete** flashcards
+- ⬅️ ➡️ **Navigate** between cards
+- ⌨️ **Keyboard shortcuts** (Arrow keys + Space)
+- 💾 **Data persistence** with localStorage
+- 🌙 **Clean dark themed UI** with premium aesthetics
+
+---
+
+## 🛠️ Tech Stack
+- **Framework**: Next.js 14 (App Router)
+- **Styling**: Tailwind CSS
+- **Language**: TypeScript
+- **State**: React Hooks (useState, useEffect)
+- **Persistence**: localStorage API
+- **Animations**: Framer Motion
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js 18+
+- npm or yarn
+
+### Installation
 ```bash
+git clone https://github.com/SummarRajpoot/CodeAlpha_FlashcardQuizApp.git
+cd CodeAlpha_FlashcardQuizApp
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📁 Project Structure
+```
+CodeAlpha_FlashcardQuizApp/
+├── app/
+│   ├── page.tsx          # Main application logic & UI
+│   ├── layout.tsx        # Root layout & Typography
+│   └── globals.css       # Global styles & 3D Utilities
+├── components/
+│   ├── FlashCard.tsx     # 3D Card flip component
+│   └── CardModal.tsx     # Add/Edit form modal
+└── README.md
+```
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 👨‍💻 Developer
+**Muhammad Summar Usman**  
+GitHub: [@SummarRajpoot](https://github.com/SummarRajpoot)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🏢 Internship
+This project was built as part of the **CodeAlpha App Development Internship Program**.
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+© 2025 Muhammad Summar Usman · CodeAlpha Internship
