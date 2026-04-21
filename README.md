@@ -7,7 +7,7 @@ A modern flashcard-based study app built with Next.js 14 and Tailwind CSS. Creat
 ---
 
 ## 🌐 Live Demo
-[View Live App](https://code-alpha-flashcard-quiz-app.vercel.app/)
+[View Live App](https://code-alpha-flashcard-quiz-app-inky.vercel.app/)
 
 ---
 
